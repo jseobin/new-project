@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Seoul Reconstruction Agency</title>
+    <link rel="stylesheet" href="./styles/base.css">
+  </head>
+  <body>
+    <div class="top-actions" aria-label="Time controls">
+      <button data-action="pause">Pause/Resume</button>
+      <button data-action="speed" data-speed="1">1x</button>
+      <button data-action="speed" data-speed="2">2x</button>
+      <button data-action="speed" data-speed="4">4x</button>
+      <button data-action="advance" data-hours="1">+1h</button>
+      <button data-action="advance" data-hours="24">+1d</button>
+      <button data-action="save">Save</button>
+      <button data-action="load">Load</button>
+    </div>
+    <div id="app"></div>
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>

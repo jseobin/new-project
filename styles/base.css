@@ -1,0 +1,90 @@
+:root {
+  color-scheme: light;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.45;
+  color: #1d2329;
+  background: #eef2f4;
+}
+
+body {
+  margin: 0;
+}
+
+button {
+  border: 1px solid #69737d;
+  border-radius: 6px;
+  background: #ffffff;
+  color: #1d2329;
+  font: inherit;
+  padding: 0.45rem 0.65rem;
+  cursor: pointer;
+}
+
+button.active {
+  border-color: #0d6b57;
+  background: #d8f3ea;
+}
+
+.top-actions,
+.button-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.top-actions {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  padding: 0.75rem;
+  background: #dce5e8;
+  border-bottom: 1px solid #b5c1c7;
+}
+
+.app-shell {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1rem;
+  padding: 1rem;
+}
+
+section {
+  border: 1px solid #c2ccd1;
+  border-radius: 8px;
+  background: #ffffff;
+  padding: 1rem;
+}
+
+h1,
+h2,
+h3 {
+  margin-top: 0;
+}
+
+ul,
+dl {
+  margin-bottom: 0;
+}
+
+dt {
+  font-weight: 700;
+}
+
+dd {
+  margin: 0 0 0.5rem;
+}
+
+.event {
+  border-color: #9c3f2f;
+  background: #fff2ef;
+}
+
+.error {
+  border-color: #9c3f2f;
+  background: #fff7e6;
+}
+
+.main-menu {
+  max-width: 680px;
+  margin: 4rem auto;
+}
